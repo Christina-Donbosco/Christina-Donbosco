@@ -11,7 +11,7 @@ Full Stack Developer Intern at **SkillForge Technologies Pvt Ltd** and HND Compu
 
 ## Projects
 - **[Hopeline](https://github.com/Christina-Donbosco/hopeline-disaster-management):** disaster relief coordination system connecting victims, donors, volunteers and NGOs (PHP, MySQL, JavaScript)
-- **SkillPro:** institution web application for courses and students (PHP, MySQL)
+- **[SkillPro Institute](https://github.com/Christina-Donbosco/skillpro-institute-web-app):** web application for a vocational training institute with course applications, student portal pages and an admin panel (PHP, MySQL, JavaScript)
 - **[Cozy Comfort Order Management](https://github.com/Christina-Donbosco/cozy-comfort-order-management):** ASP.NET Core REST API with JWT authentication for sellers, distributors and a manufacturer (SQL Server)
 - **Connect Me:** employee management system (Java, OOP)
 - **Billing System:** billing and invoice management (C++)
