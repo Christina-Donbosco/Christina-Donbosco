@@ -14,7 +14,7 @@ Full Stack Developer Intern at **SkillForge Technologies Pvt Ltd** and HND Compu
 - **[SkillPro Institute](https://github.com/Christina-Donbosco/skillpro-institute-web-app):** web application for a vocational training institute with course applications, student portal pages and an admin panel (PHP, MySQL, JavaScript)
 - **[Cozy Comfort Order Management](https://github.com/Christina-Donbosco/cozy-comfort-order-management):** ASP.NET Core REST API with JWT authentication for sellers, distributors and a manufacturer (SQL Server)
 - **[Connect Me](https://github.com/Christina-Donbosco/connect-me-employee-management):** HR desktop application for employee, department and designation management (Java Swing)
-- **Billing System:** billing and invoice management (C++)
+- **[Meal Hut Billing System](https://github.com/Christina-Donbosco/meal-hut-billing-system-cpp):** console billing application in C++ with menu, multi-item orders and itemised receipts
 
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/christina-donbosco)
