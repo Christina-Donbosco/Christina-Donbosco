@@ -15,6 +15,7 @@ Full Stack Developer Intern at **SkillForge Technologies Pvt Ltd** and HND Compu
 - **[Cozy Comfort Order Management](https://github.com/Christina-Donbosco/cozy-comfort-order-management):** ASP.NET Core REST API with JWT authentication for sellers, distributors and a manufacturer (SQL Server)
 - **[Connect Me](https://github.com/Christina-Donbosco/connect-me-employee-management):** HR desktop application for employee, department and designation management (Java Swing)
 - **[Meal Hut Billing System](https://github.com/Christina-Donbosco/meal-hut-billing-system-cpp):** console billing application in C++ with menu, multi-item orders and itemised receipts
+- **[EcoStay Retreat](https://github.com/Christina-Donbosco/ecostay-retreat-android-app):** native Android booking app with Firebase authentication (Java)
 
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/christina-donbosco)
